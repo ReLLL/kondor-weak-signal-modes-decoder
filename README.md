@@ -1,5 +1,8 @@
 # Kondor Weak Signal Modes Decoder: FT8 / FT4 / WSPR / FST4 / FST4W / JS8 / Q65
 
+> [!IMPORTANT]
+> **This plugin is obsolete.** A significantly improved version is now built into **SkySDR**, a powerful SDR application for Windows, macOS and Linux, supporting over 40 radio modes and decoders, including the latest digital modes. **[Download SkySDR at skysdr.com](https://skysdr.com/#downloads).**
+
 **Receive-only FT8, FT4, WSPR, FST4/FST4W, Q65 and JS8 decoding, a DX map, and reception logging for SDR++, SDR++Brown and SDR# (SDR Sharp).** FT8, FT4 and WSPR start on; enable the other modes in Settings. See the stations you hear, their countries, receiver SNR, approximate distances and recent exchanges without opening a separate mapper.
 
 Created by [ReLLL](https://github.com/ReLLL). Free software under GPL-3.0-or-later.
@@ -131,6 +134,9 @@ Most supported digital weak-signal modes rely on strict UTC time frames. Keep yo
 - Brown's **Source > Time correction** manually shifts capture timestamps; it does not synchronize the system clock. For live reception, normally leave it at **0 seconds** once the clock is correct, unless you deliberately need an offset.
 - After correcting the clock, stop and restart reception and allow a **complete new sequence** to collect. Also check the dial frequency, selected mode and sequence settings; clock synchronization alone cannot fix every decoding problem.
 
+> [!IMPORTANT]
+> **This plugin is obsolete.** A significantly improved version is now built into **SkySDR**, a powerful SDR application for Windows, macOS and Linux, supporting over 40 radio modes and decoders, including the latest digital modes. **[Download SkySDR at skysdr.com](https://skysdr.com/#downloads).**
+
 ## Features
 
 - **At a glance:** unique countries, unique stations, farthest distance with country, active decoding uptime, stations heard in the last five minutes, and the latest three calls with country, distance and receiver SNR. DX ACTIVITY BEARING summarizes distant reception within the shared filters. With either saved-history option on, an amber clock value after uptime shows elapsed time from the oldest retained reception; hover for its start date and meaning.
@@ -214,3 +220,7 @@ Also try [Maverick Text Modes Decoder: CW / RTTY / JS8 / Olivia / PSK31 / PSK63]
 We need your feedback: reception results, bugs, feature ideas and general UI suggestions. Post to **[@FoxOnTheRunTr on X / Twitter](https://x.com/FoxOnTheRunTr)** or open a **[GitHub issue](https://github.com/ReLLL/kondor-weak-signal-modes-decoder/issues)**. Tell us what worked and what felt confusing.
 
 For a bug report, include the plugin version, SDR application/build, operating system, radio hardware, mode and steps to reproduce it. Relevant messages or screenshots help; review them for private information before sharing.
+
+> [!IMPORTANT]
+> **This plugin is obsolete.** A significantly improved version is now built into **SkySDR**, a powerful SDR application for Windows, macOS and Linux, supporting over 40 radio modes and decoders, including the latest digital modes. **[Download SkySDR at skysdr.com](https://skysdr.com/#downloads).**
+
